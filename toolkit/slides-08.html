@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0F2852;--teal:#A88B4A;--mint:#ECE6D8;--ink:#13233A;--muted:#5B6B7F;--gold:#C2A878;--paper:#F7F5F0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Inter",sans-serif;background:#ccc}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);padding:120px 96px 190px;display:flex;flex-direction:column;justify-content:center}
+.s>*{position:relative;z-index:1}.s>.num,.s>.deco,.s>.brand,.s>.pg,.s>.swipe{position:absolute}
+.dark{background:var(--navy);color:#fff}
+.brand{position:absolute;left:96px;bottom:60px;line-height:0;font-weight:700;font-size:28px;letter-spacing:.5px}
+.brand span{color:var(--teal)}
+
+.pg{position:absolute;right:96px;bottom:64px;font-size:26px;color:var(--muted);font-weight:500}
+.dark .pg{color:#9FB3C8}
+.tag{display:inline-block;font-size:26px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--teal);margin-bottom:36px}
+.dark .tag{color:#D4BA82}
+.num{font-family:"Inter Display","Inter";font-weight:800;font-size:220px;line-height:1;color:var(--mint);right:80px;top:60px;z-index:0}
+h1{font-family:"Inter Display","Inter";font-weight:800;font-size:116px;line-height:1.04;letter-spacing:-2px}
+h2{font-family:"Inter Display","Inter";font-weight:800;font-size:80px;line-height:1.08;letter-spacing:-1.5px;margin-bottom:48px;max-width:860px}
+p{font-size:42px;line-height:1.45;color:var(--ink)}
+.dark p{color:#DCE6F0}
+.rule{width:120px;height:8px;background:var(--gold);margin:48px 0}
+.box{background:#fff;border-left:10px solid var(--teal);padding:36px 40px;margin-top:44px;border-radius:6px}
+.box p{font-size:38px}
+.law{font-size:30px;color:var(--muted);margin-top:40px;font-weight:500}
+ul{list-style:none;margin-top:12px}
+li{font-size:40px;line-height:1.35;padding:22px 0 18px 56px;position:relative;border-bottom:2px solid #E4E1D8}
+li:before{content:"";position:absolute;left:0;top:38px;width:24px;height:24px;border-radius:50%;background:var(--teal)}
+.swipe{position:absolute;right:96px;bottom:150px;font-size:30px;font-weight:600;color:#D4BA82}
+.cover-sub{font-size:44px;line-height:1.4;color:#DCE6F0;max-width:820px}
+.disc{font-size:28px;color:#9FB3C8;margin-top:60px;line-height:1.5}
+.cta{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:36px;padding:26px 44px;border-radius:60px;margin-top:20px}
+.deco{position:absolute;right:-180px;top:-180px;width:620px;height:620px;border-radius:50%;border:70px solid rgba(194,168,120,.10)}
+.brand img{height:36px}.toplogo{width:400px;margin-bottom:70px}.biglogo{width:620px;margin-bottom:70px}
+/* LIGHT variant for cover & CTA (alternating grid blocks) */
+.light{background:#fff;color:var(--navy)}
+.light h1,.light h2{color:var(--navy)}
+.light .cover-sub,.light p{color:var(--ink)}
+.light .tag{color:var(--teal)}
+.light .swipe{color:var(--teal)}
+.light .pg{color:var(--muted)}
+.light .disc{color:var(--muted)}
+.light .deco{border-color:rgba(194,168,120,.22)}
+.light .cta{background:var(--navy);color:#fff}
+.light .frame{position:absolute;left:0;top:0;width:100%;height:18px;background:var(--navy)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="s light" id="s1">
+  <div class="frame"></div><div class="deco"></div>
+  <img class="toplogo" src="logo_full_navy.png">
+  <h1>Promosi klinik di Instagram, boleh?</h1>
+  <div class="rule"></div>
+  <p class="cover-sub">6 aturan iklan pelayanan kesehatan yang wajib dipahami dokter, rumah sakit dan pemilik klinik.</p>
+  <div class="swipe">Geser →</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">1/8</div>
+</section>
+
+<!-- 2 -->
+<section class="s" id="s2">
+  <div class="num">01</div>
+  <div class="tag">Boleh, dengan syarat</div>
+  <h2>Fasyankes boleh beriklan</h2>
+  <p>Fasilitas pelayanan kesehatan <b>boleh</b> beriklan dan membuat publikasi. Isinya wajib <b>akurat</b>, berbasis bukti, informatif, edukatif dan bertanggung jawab.</p>
+  <div class="box"><p>Cantumkan nama dan alamat fasilitas serta tanggal publikasi pada materi promosi Anda.</p></div>
+  <div class="law">Permenkes 1787/2010, Pasal 3 &amp; Pasal 4</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">2/8</div>
+</section>
+
+<!-- 3 -->
+<section class="s" id="s3">
+  <div class="num">02</div>
+  <div class="tag">Testimoni</div>
+  <h2>Testimoni pasien dilarang</h2>
+  <p>Iklan atau publikasi pelayanan kesehatan <b>dilarang</b> memuat <b>testimoni</b>. Unggahan ulasan atau video &ldquo;cerita sukses&rdquo; pasien berisiko melanggar.</p>
+  <div class="box"><p>Foto pasien adalah data kesehatan. Tanpa persetujuan pasien, unggahan itu juga berisiko melanggar UU PDP.</p></div>
+  <div class="law">Permenkes 1787/2010, Pasal 5 huruf n; UU 27/2022 tentang PDP, Pasal 4</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">3/8</div>
+</section>
+
+<!-- 4 -->
+<section class="s" id="s4">
+  <div class="num">03</div>
+  <div class="tag">Promo harga</div>
+  <h2>Diskon &amp; bonus dilarang</h2>
+  <p>Promosi penjualan dalam bentuk apa pun, termasuk <b>diskon</b>, imbalan atas layanan kesehatan, atau skema <b>multi-level marketing</b>, tidak diperbolehkan.</p>
+  <div class="box"><p>Ganti &ldquo;Promo 50%&rdquo; dengan informasi layanan dan jam praktik yang jelas.</p></div>
+  <div class="law">Permenkes 1787/2010, Pasal 5 huruf m</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">4/8</div>
+</section>
+
+<!-- 5 -->
+<section class="s" id="s5">
+  <div class="num">04</div>
+  <div class="tag">Klaim</div>
+  <h2>Hindari &ldquo;terbaik&rdquo;</h2>
+  <p>Dilarang memuji diri berlebihan, memakai kata superlatif atau &ldquo;<b>satu-satunya</b>&rdquo;, serta <b>membandingkan</b> atau mencela mutu fasyankes lain.</p>
+  <div class="box"><p>Tulis fakta yang bisa dibuktikan: jenis layanan, alat, izin dan status akreditasi.</p></div>
+  <div class="law">Permenkes 1787/2010, Pasal 5 huruf d &amp; e</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">5/8</div>
+</section>
+
+<!-- 6 -->
+<section class="s" id="s6">
+  <div class="num">05</div>
+  <div class="tag">Tenaga medis</div>
+  <h2>Dokter bukan model iklan</h2>
+  <p>Tenaga kesehatan <b>dilarang</b> menjadi model iklan obat, alat kesehatan dan fasilitas pelayanan kesehatan, kecuali iklan layanan masyarakat.</p>
+  <div class="box"><p>Konten edukasi dan ajakan hidup sehat tetap boleh. Pisahkan akun pribadi dari akun publik.</p></div>
+  <div class="law">Permenkes 1787/2010, Pasal 8 ayat (1); Fatwa MKEK IDI No. 029/PB/K/MKEK/04/2021</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">6/8</div>
+</section>
+
+<!-- 7 -->
+<section class="s" id="s7">
+  <div class="num">06</div>
+  <div class="tag">Iklan daring</div>
+  <h2>Iklan bukan konsultasi</h2>
+  <p>Iklan atau publikasi fasyankes di internet <b>tidak boleh</b> dijadikan sarana <b>telemedisin</b>. Pelanggaran dapat berujung pencabutan izin hingga permanen.</p>
+  <div class="box"><p>Arahkan pertanyaan medis ke layanan telemedisin resmi, bukan DM Instagram.</p></div>
+  <div class="law">Permenkes 1787/2010, Pasal 10 &amp; Pasal 14</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">7/8</div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s light" id="s8">
+  <div class="frame"></div><div class="deco"></div>
+  <img class="biglogo" src="logo_full_navy.png">
+  <div class="tag">Sebelum unggah promosi</div>
+  <h2 style="font-size:84px">Promosi boleh, asal patuh aturan.</h2>
+  <p>Simpan postingan ini dan bagikan ke tim marketing atau manajemen klinik Anda.</p>
+  <div style="margin-top:56px"><span class="cta">Ikuti @mediclaw.id</span></div>
+  <p class="disc">Konten ini merupakan informasi hukum umum dan bukan nasihat hukum. Konsultasikan kondisi spesifik Anda dengan advokat.</p>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">8/8</div>
+</section>
+
+</body></html>

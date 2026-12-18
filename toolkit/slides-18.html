@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0F2852;--teal:#A88B4A;--mint:#ECE6D8;--ink:#13233A;--muted:#5B6B7F;--gold:#C2A878;--paper:#F7F5F0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Inter",sans-serif;background:#ccc}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);padding:120px 96px 190px;display:flex;flex-direction:column;justify-content:center}
+.s>*{position:relative;z-index:1}.s>.num,.s>.deco,.s>.brand,.s>.pg,.s>.swipe{position:absolute}
+.dark{background:var(--navy);color:#fff}
+.brand{position:absolute;left:96px;bottom:60px;line-height:0;font-weight:700;font-size:28px;letter-spacing:.5px}
+.brand span{color:var(--teal)}
+
+.pg{position:absolute;right:96px;bottom:64px;font-size:26px;color:var(--muted);font-weight:500}
+.dark .pg{color:#9FB3C8}
+.tag{display:inline-block;font-size:26px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--teal);margin-bottom:36px}
+.dark .tag{color:#D4BA82}
+.num{font-family:"Inter Display","Inter";font-weight:800;font-size:220px;line-height:1;color:var(--mint);right:80px;top:60px;z-index:0}
+h1{font-family:"Inter Display","Inter";font-weight:800;font-size:116px;line-height:1.04;letter-spacing:-2px}
+h2{font-family:"Inter Display","Inter";font-weight:800;font-size:80px;line-height:1.08;letter-spacing:-1.5px;margin-bottom:48px;max-width:860px}
+p{font-size:42px;line-height:1.45;color:var(--ink)}
+.dark p{color:#DCE6F0}
+.rule{width:120px;height:8px;background:var(--gold);margin:48px 0}
+.box{background:#fff;border-left:10px solid var(--teal);padding:36px 40px;margin-top:44px;border-radius:6px}
+.box p{font-size:38px}
+.law{font-size:30px;color:var(--muted);margin-top:40px;font-weight:500}
+ul{list-style:none;margin-top:12px}
+li{font-size:40px;line-height:1.35;padding:22px 0 18px 56px;position:relative;border-bottom:2px solid #E4E1D8}
+li:before{content:"";position:absolute;left:0;top:38px;width:24px;height:24px;border-radius:50%;background:var(--teal)}
+.swipe{position:absolute;right:96px;bottom:150px;font-size:30px;font-weight:600;color:#D4BA82}
+.cover-sub{font-size:44px;line-height:1.4;color:#DCE6F0;max-width:820px}
+.disc{font-size:28px;color:#9FB3C8;margin-top:60px;line-height:1.5}
+.cta{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:36px;padding:26px 44px;border-radius:60px;margin-top:20px}
+.deco{position:absolute;right:-180px;top:-180px;width:620px;height:620px;border-radius:50%;border:70px solid rgba(194,168,120,.10)}
+.brand img{height:36px}.toplogo{width:400px;margin-bottom:70px}.biglogo{width:620px;margin-bottom:70px}.tight li{font-size:36px;padding:16px 0 14px 52px}.tight li:before{top:28px}</style></head><body>
+
+<!-- 1 COVER -->
+<section class="s dark" id="s1">
+  <div class="deco"></div>
+  <img class="toplogo" src="logo_full_white.png">
+  <h1>Mau merekrut dokter asing?</h1>
+  <div class="rule"></div>
+  <p class="cover-sub">6 aturan praktik Tenaga Medis WNA lulusan luar negeri menurut UU Kesehatan.</p>
+  <div class="swipe">Geser →</div>
+  <div class="brand"><img src="logo_word_white.png"></div><div class="pg">1/8</div>
+</section>
+
+<!-- 2 -->
+<section class="s" id="s2">
+  <div class="num">01</div>
+  <div class="tag">Siapa yang boleh</div>
+  <h2>Hanya spesialis dan subspesialis</h2>
+  <p>Tenaga Medis WNA lulusan luar negeri dapat praktik di Indonesia hanya untuk <b>Tenaga Medis spesialis dan subspesialis</b> serta Tenaga Kesehatan tingkat kompetensi tertentu, <b>setelah evaluasi kompetensi</b>.</p>
+  <div class="box"><p>Pastikan kualifikasi calon dokter memenuhi syarat sebelum menegosiasikan kontrak.</p></div>
+  <div class="law">UU 17/2023 tentang Kesehatan, Pasal 248 ayat (1)</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">2/8</div>
+</section>
+
+<!-- 3 -->
+<section class="s" id="s3">
+  <div class="num">02</div>
+  <div class="tag">Evaluasi kompetensi</div>
+  <h2>Dua tahap penilaian</h2>
+  <p>Evaluasi kompetensi terdiri atas <b>kelengkapan administratif</b> dan <b>penilaian kemampuan praktik</b> (penyetaraan kompetensi dan uji kompetensi).</p>
+  <ul class="tight">
+    <li>Hasil <b>kompeten</b>: wajib mengikuti adaptasi di Fasilitas Pelayanan Kesehatan</li>
+    <li>Hasil <b>belum kompeten</b>: wajib kembali ke negara asal</li>
+  </ul>
+  <div class="law">UU 17/2023 tentang Kesehatan, Pasal 248 ayat (3) s.d. (9)</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">3/8</div>
+</section>
+
+<!-- 4 -->
+<section class="s" id="s4">
+  <div class="num">03</div>
+  <div class="tag">Masa adaptasi</div>
+  <h2>Adaptasi pun wajib STR dan SIP</h2>
+  <p>Selama adaptasi di Fasilitas Pelayanan Kesehatan, Tenaga Medis WNA <b>wajib memiliki STR dan SIP</b>. Pengecualian tertentu berlaku bagi yang telah <b>praktik paling singkat 5 tahun</b> di luar negeri.</p>
+  <div class="box"><p>Jangan biarkan dokter mulai menangani pasien sebelum STR dan SIP terbit.</p></div>
+  <div class="law">UU 17/2023 tentang Kesehatan, Pasal 249 dan Pasal 250</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">4/8</div>
+</section>
+
+<!-- 5 -->
+<section class="s" id="s5">
+  <div class="num">04</div>
+  <div class="tag">Syarat pendayagunaan</div>
+  <h2>Atas permintaan Fasyankes</h2>
+  <p>Praktik harus berdasarkan <b>permintaan Fasilitas Pelayanan Kesehatan</b>, untuk <b>alih teknologi dan ilmu pengetahuan</b>. Fasyankes wajib <b>mengutamakan</b> Tenaga Medis warga negara Indonesia.</p>
+  <div class="box"><p>Dokumentasikan alasan kebutuhan dan rencana alih teknologi kepada tenaga lokal.</p></div>
+  <div class="law">UU 17/2023 tentang Kesehatan, Pasal 251 ayat (1) dan (2)</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">5/8</div>
+</section>
+
+<!-- 6 -->
+<section class="s" id="s6">
+  <div class="num">05</div>
+  <div class="tag">Jangka waktu</div>
+  <h2>Izin 2 tahun, diperpanjang sekali</h2>
+  <p>STR dan SIP Tenaga Medis WNA berlaku <b>2 tahun</b> dan dapat <b>diperpanjang 1 kali</b> untuk 2 tahun berikutnya. Batas waktu ini <b>tidak berlaku</b> di Kawasan Ekonomi Khusus.</p>
+  <div class="box"><p>Selaraskan masa kontrak kerja dengan masa berlaku STR dan SIP.</p></div>
+  <div class="law">UU 17/2023 tentang Kesehatan, Pasal 251 ayat (1) dan (3), Pasal 252</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">6/8</div>
+</section>
+
+<!-- 7 -->
+<section class="s" id="s7">
+  <div class="num">06</div>
+  <div class="tag">Kewajiban Fasyankes</div>
+  <h2>Bahasa Indonesia dan syarat lain</h2>
+  <p>Fasyankes pengguna wajib memfasilitasi <b>pendidikan dan pelatihan bahasa Indonesia</b>. Persyaratan lain sesuai peraturan perundang-undangan tetap berlaku.</p>
+  <ul class="tight">
+    <li>Izin penggunaan tenaga kerja asing</li>
+    <li>Izin tinggal dan visa kerja</li>
+    <li>Aturan pelaksana dalam PP 28/2024</li>
+  </ul>
+  <div class="law">UU 17/2023 tentang Kesehatan, Pasal 253, 256, 257</div>
+  <div class="brand"><img src="logo_word_navy.png"></div><div class="pg">7/8</div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s dark" id="s8">
+  <div class="deco"></div>
+  <img class="biglogo" src="logo_full_white.png">
+  <div class="tag">Tenaga Medis WNA</div>
+  <h2 style="font-size:84px">Rekrut sesuai aturan, sejak awal.</h2>
+  <p>Simpan postingan ini dan bagikan ke direksi, bagian SDM dan pemilik rumah sakit atau klinik Anda.</p>
+  <div style="margin-top:56px"><span class="cta">Ikuti @mediclaw.id</span></div>
+  <p class="disc">Konten ini merupakan informasi hukum umum dan bukan nasihat hukum. Konsultasikan kondisi spesifik Anda dengan advokat.</p>
+  <div class="brand"><img src="logo_word_white.png"></div><div class="pg">8/8</div>
+</section>
+
+</body></html>
